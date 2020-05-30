@@ -1,1 +1,0 @@
-[UnNamed Therapist AI]
