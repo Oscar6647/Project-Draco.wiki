@@ -1,0 +1,5 @@
+Throughout the development of missions in space resources are consumed and accidents can happen, that’s why we made this code that helps to verify the well-being of the most relevant aspects from a mission: the ship and of course their crew. 
+
+This system analyzes the number of resources in the ship and calculates there is enough food, water, air and fuel to manage a well subsistence of all this goods to finish the mission successfully, also it gives an alarm in case there are not enough supplies for all the time left, giving a calculation on how much time lefts for supplies to finish and take a decision of coming back.
+
+Also, we verify the physical and psychological health in each astronaut, on a test in which they express how they have felt, if they have fulfilled their basic needs, done exercise and much other factors which help us to understand their state and make action in case it is needed, giving them advice in the areas they have problems. This in order to show astronauts they are not alone and feel they have support covering their backs.
